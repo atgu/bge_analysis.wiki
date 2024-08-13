@@ -29,6 +29,7 @@ Then, we import the unphased BGEN file in Hail using the import_bgen function, a
 `bgen_rsids = db.annotate_rows_db(bgen, 'dbSNP_rsid')`
 
 `new_path =  "gs://neurogap-bge-imputed-regional/glimpse2/bgen/INFO0.8_filtered_unphased/neurogap_final_merged_chr22_INFO0.8_rsIDs.bgen"`
+
 `hl.export_bgen(bgen_rsids,output=new_path,varid=(bgen_rsids['dbSNP_rsid'].rsid[0]))`
 
 
