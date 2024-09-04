@@ -29,7 +29,7 @@ autosomes = [f'chr{x}' for x in range(1, 23)]
 
 for chrom in autosomes:
     # Filter the MatrixTable to the current chromosome
-    mt_chrom = bgen_rsids.filter_rows(bgen_rsids.locus.contig == chrom)
+    mt_chrom = mt_rsids.filter_rows(mt_rsids.locus.contig == chrom)
     
     # Export the filtered MatrixTable as a BGEN file with RSIDs 
     output_path = f'gs://neurogap-bge-imputed-regional/glimpse2/bgen/INFO0.8_filtered_unphased/neurogap_final_merged_INFO0.8_rsIDs_{chrom}'
