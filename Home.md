@@ -5,9 +5,9 @@ Welcome to the BGE (Blended Genome Exome) Analysis Wiki!
 Requires access to the Terra PUMAS_Analysis_Resources workspace.
 
 Must have the following installed: 
-[Hail]( https://hail.is/docs/0.2/getting_started.html)
-Python3
-Jupyter Notebook
-Plink2
-R
+[Hail]( https://hail.is/docs/0.2/getting_started.html)\n
+Python3\n
+Jupyter Notebook\n
+Plink2\n
+R\n
 
