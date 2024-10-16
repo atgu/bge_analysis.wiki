@@ -10,7 +10,7 @@ Must have the following installed:
 * [Hail](https://hail.is/docs/0.2/getting_started.html)
 * Python3 
 * Jupyter Notebook
-* Plink2
-* R
+* [Plink2](https://www.cog-genomics.org/plink/2.0/)
+* R / RStudio
 
 
