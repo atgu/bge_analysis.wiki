@@ -1,6 +1,6 @@
 Using the scripts found [here](https://github.com/atgu/bge_analysis/tree/main/tutorials), we can perform variant and sample-level QC on the BGE genotypes to prepare them for input into PRS-CS. 
 
-The first step is to use the Python/Hail code provided in the [jupyter notebook](https://github.com/atgu/bge_analysis/blob/main/tutorials/PRS_QC.ipynb) to read in the .bgen files and the manifest file which contains sample-level information like age, sex, phenotype, and cohort. 
+The first step is to use the Python/Hail code provided in the [jupyter notebook](https://github.com/atgu/bge_analysis/blob/main/tutorials/PRS_QC-Uganda.ipynb) to read in the .bgen files and the manifest file which contains sample-level information like age, sex, phenotype, and cohort. 
 
 This notebook was run using [hailctl dataproc](https://hail.is/docs/0.2/cloud/google_cloud.html) with the following commands:
 
